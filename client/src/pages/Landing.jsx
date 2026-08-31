@@ -130,7 +130,7 @@ export default function Landing() {
 
       {/* Philosophy */}
       <section id="philosophy" className="relative py-24 md:py-32 px-4 md:px-16 bg-primary text-background overflow-hidden">
-        <div className="absolute inset-0 opacity-40">
+        <div className="absolute inset-0 opacity-40">                                                     
           <img src="/campus-bg.jpg" alt="VESIT College Campus" className="w-full h-full object-cover" />
         </div>
         <div className="relative z-10 max-w-4xl mx-auto flex flex-col gap-6 md:gap-8">
@@ -302,7 +302,7 @@ function ProtocolCard({ step, title, desc, visual }) {
           {visual}
         </div>
       </div>
-    </div>
+    </div>  
   );
 }
 
